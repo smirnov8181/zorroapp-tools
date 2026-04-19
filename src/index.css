@@ -1,0 +1,28 @@
+@import "tailwindcss";
+
+:root {
+  /* Zorro design tokens */
+  --accent: #FF6B35;
+  --accent-bg: rgba(255, 107, 53, 0.1);
+
+  --text: #1a1a2e;
+  --text-secondary: #6b7280;
+  --surface: #ffffff;
+  --surface-2: #f9fafb;
+  --border: #e5e7eb;
+
+  font-family: system-ui, -apple-system, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  color-scheme: light dark;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background: var(--surface);
+  color: var(--text);
+}
